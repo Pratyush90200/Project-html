@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="eng">
+    <head>  
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+    </head>
+    
+
+        <style>
+            body{
+                background-color: rgb(166, 221, 171);
+            }
+            <!-- h1{
+                color: rgb(246, 85, 85);
+                text-align: center;
+            } -->
+            .headclass{
+                color: white;
+             }
+
+             #head-id{
+                color: yellow;
+             }
+             #head-id{
+                padding: 10px;
+                background-color: rgb(4, 249, 118);
+                border: 2px solid black;
+                box-shadow: 0 0 10px rgba(102, 98, 220, 0.5);
+                height: 300px; ;
+                width: 300px;
+                transition: all 0.3s ease;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                text-decoration: solid;
+                border-radius: 0%;
+                margin: 5%;
+                
+             }
+        </style>
+    <body>
+        <div>
+        <h1 class="headclass"><strong>Welcome</strong></h1>
+
+        <h3>Sub Heading</h3>
+
+        <h6 class="headclass"><u>Sub Sub Heading</u></h6>
+    </div>
+
+       
+    
+
+        <hr>
+        <p> <strong> Web Development is the process of creating and maintaining websites. It involves designing web pages, writing code, and making websites work properly on the internet. Technologies like HTML, CSS, and JavaScript are commonly used to build web pages and improve user experience.<strong> <p>
+
+        <list>
+            <ol>
+                <li>List Item 1</li>
+                <li>List Item 2</li>
+                <li>List Item 3</li>
+            </ol>
+        </list>
+
+        <list>
+            <ul>
+                <li>List Item 1</li>
+                <li>List Item 2</li>
+                <li>List Item 3</li>
+
+                <table border="2" Cellspacing="8"
+                cellpadding="5">
+    <tr> 
+    
+       <th>Name</tḥ/> 
+        <th>Age</th>
+        <th>class</th>
+    </tr>
+    <tr>
+        <td>Dante</td>
+        <td>16</td>
+        <td>Cse</td>
+    </tr>
+    <tr>
+        <td>Vergil</td>
+        <td>16</td>
+        <td>AI/ml</td>
+    </tr>
+</table>
+
+<form action="">
+
+</form>
+
+
+
+  </ul>
+        </list>
+        <a href="https://www.google.com">Google</a>
+
+        <img src="https://www.google.com/images/branding/googlelogo/1x/googlelogo_color_272x92dp.png" alt="logo">\
+
+        
+
+        
+        
+    </body>
+</html>
+<form>
+<label for="name">Full Name:</label><style>label</style><br>
+<input type="text" id="name" name="name" placeholder="Enter your name"><br><br>
+
+<label for="username">Username:</label><br>
+<input type="text" id="username" name="username" placeholder="Enter your username"><br><br>
+
+<label for="email">Email:</label><br>
+<input type="email" id="email" name="email" placeholder="Enter your email"><br><br>
+
+<label for="password">Password:</label><br>
+<input type="password" id="password" placeholder="Enter your password">
+<button type="button" onclick="togglePassword()">SHOW</button>
+<br><br>
+
+<label>Gender:</label><br>
+<input type="radio" name="gender" value="male"> Male
+<input type="radio" name="gender" value="female"> Female
+<br><br>
+
+<label for="age">Age:</label><br>
+<input type="number" id="age" name="age" placeholder="Enter your age"><br><br>
+
+<!-- Buttons -->
+<input type="submit" value="Submit">
+<input type="reset" value="Reset">
+
+</form>
+<div id="head-id">
+        <h1><strong>Thank You</strong></h1>
+    </div>
+<script>
+// show/hide password
+function togglePassword() {
+  var x = document.getElementById("password");
+  x.type = (x.type === "password") ? "text" : "password";
+}
+
+// enter → next field
+const inputs = document.querySelectorAll("input");
+
+inputs.forEach((input, index) => {
+  input.addEventListener("keydown", function(e) {
+    if (e.key === "Enter") {
+      e.preventDefault();
+
+      // last input → submit form
+      if (index === inputs.length - 1) {
+        input.form.submit();
+      } else {
+        inputs[index + 1].focus();
+      }
+    }
+  });
+});
+
+
+
+
+
+</form>
+
+
+
+<div id="head-id">
+        <h1><strong>Thank You</strong></h1>
+    </div>
+
+
+
+
+
+
+    </body>
+</html>
+
+
+
+
+
